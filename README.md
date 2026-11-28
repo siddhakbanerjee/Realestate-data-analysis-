@@ -1,5 +1,6 @@
 
 # 🏠 Housing Market & Sales Performance Analysis
+This dashboard shows the housing market and sales performance analysis through a 3-page  Power BI dashboard. The data has been stored and manipulated through Google BigQuery. 
 
 ## 📌 Project Overview
 This project focuses on analyzing housing market trends and sales performance across regions, house types, and sales categories.  
